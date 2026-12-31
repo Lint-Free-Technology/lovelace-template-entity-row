@@ -51,6 +51,33 @@
       }
     },
     {
+      "label": "pytest: Smoke tests",
+      "type": "process",
+      "command": "bash",
+      "args": ["${workspaceFolder}/tests/run-pytest.sh", "@tests/smoke.txt"],
+      "group": "test",
+      "problemMatcher": [],
+      "presentation": { "panel": "shared", "group": "pytest" }
+    },
+    {
+      "label": "pytest: Feature tests",
+      "type": "process",
+      "command": "bash",
+      "args": ["${workspaceFolder}/tests/run-pytest.sh", "@tests/feature.txt"],
+      "group": "test",
+      "problemMatcher": [],
+      "presentation": { "panel": "shared", "group": "pytest" }
+    },
+    {
+      "label": "pytest: All tests",
+      "type": "process",
+      "command": "bash",
+      "args": ["${workspaceFolder}/tests/run-pytest.sh", "--all"],
+      "group": "test",
+      "problemMatcher": [],
+      "presentation": { "panel": "shared", "group": "pytest" }
+    },
+    {
       "label": "pytest: Visual scenarios",
       "type": "shell",
       "command": "source .venv/bin/activate && if [ -f .ha_env ]; then source .ha_env; fi; pytest tests/visual/test_scenarios.py",
