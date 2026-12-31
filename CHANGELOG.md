@@ -1,3 +1,14 @@
+### [3.0.4-beta.0](https://github.com/Lint-Free-Technology/lovelace-template-entity-row/compare/v3.0.3...v3.0.4-beta.0) (2026-12-31)
+
+
+### 🐞 Bug Fixes
+
+* Console error this.hass.formatEntityState is undefined in HA 2027.1.0 ([#135](https://github.com/Lint-Free-Technology/lovelace-template-entity-row/issues/135)) ([8ffd6a9](https://github.com/Lint-Free-Technology/lovelace-template-entity-row/commit/8ffd6a9a862043ba15ca42787a45a5f21326c86a)), closes [#133](https://github.com/Lint-Free-Technology/lovelace-template-entity-row/issues/133)
+
+### ⚙️ Miscellaneous
+
+* Migrate from rollup to rolldown for build ([#134](https://github.com/Lint-Free-Technology/lovelace-template-entity-row/issues/134)) ([a319a5a](https://github.com/Lint-Free-Technology/lovelace-template-entity-row/commit/a319a5ab582dbaf795ddcb3f7ea9e6c64ab1dc76))
+
 ### [3.0.3](https://github.com/Lint-Free-Technology/lovelace-template-entity-row/compare/v3.0.2...v3.0.3) (2026-11-05)
 
 
