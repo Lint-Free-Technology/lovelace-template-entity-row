@@ -274,7 +274,13 @@ class TemplateEntityRow extends LitElement {
     const secondaryIsText = typeof this.config.secondary === "string";
     // stateObj for state-badge cannot have undefined as will cause errors so we default to ""
     entity.state = this.config.state ?? base?.state ?? "";
-    const stateDisplay = this.config.state_display ?? (this.config.state ? entity.state : this.hass.formatEntityState(entity));
+    // Keep the displayed state independent of the active override used for the icon.
+    const displayEntity = { ...entity };
+    const stateDisplay = this.config.state_display ?? (this.config.state ? entity.state : html`<state-display
+      .hass=${this.hass}
+      .stateObj=${displayEntity}
+      .content=${"state"}
+    ></state-display>`);
     const migratedStateColor = this.config.state_color === true ? "state" : this.config.state_color == false ? "none" : undefined;
     // if our stateObj state is "" this is no state so we use "none" for color when stateObj state is "" otherwise icon be colored
     const color = this.config.color ?? migratedStateColor ?? (entity.state !== "" ? "state" : "none");
