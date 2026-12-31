@@ -7,6 +7,7 @@ for Home Assistant visual tests.
 
 - Docker
 - Python 3.11+
+- Node.js 20.19 or later in the 20.x series, or 22.12 or later
 - Node dependencies installed and build generated (`npm ci && npm run build`)
 
 ## Setup
